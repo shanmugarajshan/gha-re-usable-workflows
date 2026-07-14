@@ -1,10 +1,12 @@
 name: Reusable Workflow
-on:
-  Workflow_call:
 
-jobs: 
-    greeting:
-        runs-on: ubuntu-latest
-        steps:
-            - name: Greeting step
-              run: echo "Welcome to Reusable Workflow"
+on:
+  workflow_call:
+
+jobs:
+  greeting:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Greeting step
+        run: echo "Welcome to Reusable Workflow"
